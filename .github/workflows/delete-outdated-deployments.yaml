@@ -12,4 +12,4 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: int128/delete-deployments-action@c4ddc18e58659ab40e5ad27a12539e2085bb8296 # v1.72.0
+      - uses: int128/delete-deployments-action@95e5dca4bcf9ae6ce9403b40d0781550866dc95c # v1.74.0
